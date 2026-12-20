@@ -1,1 +1,1 @@
-# MSC_Nastran_Solving_Error110
+Sol. Removed a row of thin sliver elements from the mesh. Please run a thorough element quality check before proceeding with the Nastran analysis.
